@@ -72,6 +72,7 @@ O modelo também contempla toda a operação comercial e logística do e-commerc
 ├── ECOMMERCE/
 │   └── ecommerce_imagem.png   # Diagrama Entidade-Relacionamento refinado.
 └── README.md                  # Documentação completa do desafio e decisões de modelagem.
+```
 
 ---
 
